@@ -1,1 +1,1 @@
-Welcome to the sdd-smash-overlay-tool wiki!
+Welcome to the sdd-smash-overlay-tool wiki! This page is a work in progress.
